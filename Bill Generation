@@ -1,0 +1,61 @@
+#include <stdio.h>
+
+int main()
+{
+    int billno,day, month, year,code,quan,bill;
+    printf("                              SATTVIK FOODS           \n\n");
+    printf("---------------------------------------------------------------------------------\n\n");
+    printf("Bill no.:");
+    scanf("%d",&billno);
+    printf("Date(DD/MM/YYYY):");
+    scanf("%d/%d/%d", &day, &month, &year);
+    printf("enter code no:");
+    scanf("%d",&code);
+    if(code==1)
+    {
+        printf("Samosa = ₹15\nQuantity:");
+        scanf("%d",&quan);
+        bill=15*quan;
+        printf("Bill:%d",bill);
+    }
+    else if(code==2)
+    {
+        printf("Vadpav = ₹15\nQuantity:");
+        scanf("%d",&quan);
+        bill=15*quan;
+        printf("Bill:%d",bill);
+    }
+    else if(code==3)
+    {
+        printf("Dosa = ₹50\nQuantity:");
+        scanf("%d",&quan);
+        bill=50*quan;
+        printf("Bill:%d",bill);
+    }
+    else if(code==4)
+    {
+        printf("Idli = ₹40\nQuantity:");
+        scanf("%d",&quan);
+        bill=40*quan;
+        printf("Bill:%d",bill);
+    }
+    else if(code==5)
+    {
+        printf("Uttappa = ₹60\nQuantity:");
+        scanf("%d",&quan);
+        bill=60*quan;
+        printf("Bill:%d",bill);
+    }
+    else if(code==6)
+    {
+        printf("Fried rice = ₹100\nQuantity:");
+        scanf("%d",&quan);
+        bill=100*quan;
+        printf("Bill:%d",bill);
+    }
+    else
+    {
+        printf("wrong code entered");
+    }
+    return 0;
+}
